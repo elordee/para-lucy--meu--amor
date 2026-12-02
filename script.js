@@ -7,17 +7,15 @@ const CONFIG = {
     { pt: "Você é a minha felicidade.", zh: "你是我的幸福。" },
     { pt: "Com você, todos os dias são especiais.", zh: "和你在一起，每一天都很特别。" },
     { pt: "Obrigado por entrar na minha vida.", zh: "谢谢你来到我的生命里。" },
-    { pt: "Vamos nos casar, ok?.", zh: "无论在巴西还是在中国，我的心都属于你。" },
-    // Adicione os seus motivos de verdade aqui, por exemplo:
-    // { pt: "Seu sorriso ilumina meu dia.", zh: "你的笑容照亮我的每一天。" },
+    { pt: "Vamos nos casar, ok?", zh: "我们结婚吧，好吗？" },
   ],
 
   carta: [
     "Lucy, escrevi este site para dizer, de um jeito diferente, o quanto eu te amo.",
-    "Só tenho a agradecer a Deus po ter me presenteado com seu melhor anjinho.",
-    "Desde do dia que te conheci as cores do mundo mudaram pra mim, como já te falei mil vezes, seu sorriso colore a vida!",
-    "Sua risada e seu jeito me contagiam e dão sentido á minha existência, por você e por nòs to sempre buscando ser o melhor posssivel".
-    "Espero continuar com você pra todo o sempre, quero casar, ter filhos, ter uma vida inteira com você, tantas coisas maravilhosas que ainda temos pra viver, ando muito ansioso pra ter tudo isso com você.",
+    "Só tenho a agradecer a Deus por ter me presenteado com o seu melhor anjinho.",
+    "Desde o dia que te conheci as cores do mundo mudaram pra mim. Como já te falei mil vezes, seu sorriso colore a vida!",
+    "Sua risada e seu jeito me contagiam e dão sentido à minha existência. Por você e por nós, estou sempre buscando ser o melhor possível.",
+    "Espero continuar com você pra todo o sempre. Quero casar, ter filhos, ter uma vida inteira com você. Tantas coisas maravilhosas ainda temos pra viver, e ando muito ansioso pra ter tudo isso com você.",
     "Eu te amo. 我爱你。",
   ],
 };
